@@ -22,6 +22,7 @@ step 6: git push -u origin main                             for to push the chan
 
 - Branch merging
     - merging happens at checked out branch.(means current branch)
+    - git merge <new-branch>  
 
 
 git commands:
