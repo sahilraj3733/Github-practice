@@ -24,4 +24,6 @@ step 6: git push -u origin main                             for to push the chan
 git commands:
  git diff → Show changes between commits, commit and working tree, etc.
  git diff --staged → Show changes between staged changes and the last commit.
+ git tag -a <tagname> → Create a new tag.
+ git tag -d <tagname> → Delete a tag.
 """
