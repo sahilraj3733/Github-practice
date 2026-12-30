@@ -14,12 +14,14 @@ step 6: git push -u origin main                             for to push the chan
 - you can create a new brach by any point of commit
 - git log --oneline    to see the commit history in a concise format
 - git checkout <commit-hash>   for to switch to a specific commit
-- 
+- git switch -c branch-name → Create a branch at the current commit.
+- git checkout main   or switch    for to switch to the main branch
+- git pull origin main    for to pull the latest changes from the remote repository
 
 
 
-git checkout main   or switch    for to switch to the main branch
-git pull origin main    for to pull the latest changes from the remote repository
 
-git checkout -b new-branch-name   for to create a new branch and switch to it
+git commands:
+ git diff → Show changes between commits, commit and working tree, etc.
+ git diff --staged → Show changes between staged changes and the last commit.
 """
