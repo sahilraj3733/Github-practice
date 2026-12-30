@@ -12,20 +12,26 @@ step 6: git push -u origin main                             for to push the chan
 
 
 - you can create a new brach by any point of commit
-- git log --oneline    to see the commit history in a concise format
-- git checkout <commit-hash>   for to switch to a specific commit
-- git switch -c branch-name → Create a branch at the current commit. and switch to that
-- git branch <branch-name> -> to create a new branch
-- git branch <branch-name> shaw -> to create new branch on any commit
-- git checkout main   or switch    for to switch to the main branch
-- git pull origin main    for to pull the latest changes from the remote repository
+    - git log --oneline    to see the commit history in a concise format
+    - git checkout <commit-hash>   for to switch to a specific commit
+    - git switch -c branch-name → Create a branch at the current commit. and switch to that
+    - git branch <branch-name> -> to create a new branch
+    - git branch <branch-name> shaw -> to create new branch on any commit
+    - git checkout main   or switch    for to switch to the main branch
+    - git pull origin main    for to pull the latest changes from the remote repository
 
-
+- Branch merging
+    - merging happens at checked out branch.(means current branch)
 
 
 git commands:
- git diff → Show changes between commits, commit and working tree, etc.
- git diff --staged → Show changes between staged changes and the last commit.
- git tag -a <tagname> → Create a new tag.
- git tag -d <tagname> → Delete a tag.
+    git diff → Show changes between commits, commit and working tree, etc.
+    git diff --staged → Show changes between staged changes and the last commit.
+    git tag -a <tagname> → Create a new tag.
+    git tag -d <tagname> → Delete a tag.
+    git branch <branch-name> sha  -> create branch on particular commit
+    git log --oneline --all
+    git log --oneline --all --graph   -> to plot all 
+
+    git branch -d <branch name>  to delete branch
 """
